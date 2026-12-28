@@ -10,4 +10,5 @@
 
 #EC2+EBS+VPC+SUBNETS+SECURITY GROUPS
 
-<img width="1280" height="832" alt="Screenshot 2026-12-28 at 2 24 29 PM" src="https://github.com/user-attachments/assets/c8186e83-1a76-4c69-bbbb-8eb1b452696a" />
+<img width="1217" height="297" alt="Screenshot 2026-12-28 at 2 53 33 PM" src="https://github.com/user-attachments/assets/c67c3512-1918-4953-b141-f44b68ffa43c" />
+
