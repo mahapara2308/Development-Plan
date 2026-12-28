@@ -14,7 +14,7 @@
 # Credentials and private keys
 *.pem
 *.key
-
+==========
 # Crash logs
 crash.log
 crash.*.log
